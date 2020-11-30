@@ -10,7 +10,7 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 ## Information Collection and Use
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to Crash Log. The information that I request will be retained on your device and is not collected by me in any way.
+This service will not require any of your personal information.
 
 ## Log Data
 
@@ -22,7 +22,7 @@ Cookies are files with a small amount of data that are commonly used as anonymou
 
 This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
 
-Service Providers
+## Service Providers
 
 I may employ third-party companies and individuals due to the following reasons:
 

@@ -19,7 +19,7 @@ Using a RemoteApp program is similar to using a local application. When you impl
 9. Finish other confirmations.
 
 ## Step1 Another way
-1. copy [RemoteApp Tool](http://www.kimknight.net/remoteapptool) to Server.
+1. install [RemoteApp Tool](http://www.kimknight.net/remoteapptool) on Server.
 2. Create a RemoteApp by RemoteApp Tool's user guides.
 
 ## Step2

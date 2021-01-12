@@ -7,4 +7,8 @@ Using a RemoteApp program is similar to using a local application. When you impl
 
 # The following RemoteApp program is not in the list of authorized programs
 
-check: http://sbsfaq.com/the-following-remoteapp-program-is-not-in-the-list-of-authorized-programs-on-windows-essential-server/
+check: 
+
+http://sbsfaq.com/the-following-remoteapp-program-is-not-in-the-list-of-authorized-programs-on-windows-essential-server/
+
+https://www.beyondtrust.com/docs/privileged-identity/app-launcher-and-recording/installation/set-up-rds.htm

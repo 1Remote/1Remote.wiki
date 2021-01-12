@@ -4,9 +4,31 @@ With RemoteApp programs, you can use RDS to make programs on a Remote Desktop Se
 
 Using a RemoteApp program is similar to using a local application. When you implement RDS to provide access to a few applications, RemoteApp programs generally are easier for users to understand and use than session-based virtual desktops. Users can become confused when there is a session-based virtual desktop and a local Desktop. This is particularly true if the session-based virtual desktop is used in full-screen mode.
 
+# How to use
 
-# The following RemoteApp program is not in the list of authorized programs
+## Step1
 
+1. Open Server Manager. Select Remote Desktop Services > Collections.
+2. Select the collection needed to configure application launcher.
+3. Select RemoteApp Programs
+4. In the RemoteApp Programs area, select Tasks select > Publish RemoteApp Programs.
+5. Click Add on the Publish RemoteApp programs dialog.
+6. Select **EXE** from the application launcher installation location on the server.
+7. Click Next.
+8. On the Confirmation page, click Publish.
+9. Finish other confirmations.
+
+## Step1 Another way
+1. copy [RemoteApp Tool](http://www.kimknight.net/remoteapptool) to Server.
+2. Create a RemoteApp by RemoteApp Tool's user guides.
+
+## Step2
+Add config in PRemoteM.
+
+
+# Errors
+
+## The following RemoteApp program is not in the list of authorized programs
 check: 
 
 http://sbsfaq.com/the-following-remoteapp-program-is-not-in-the-list-of-authorized-programs-on-windows-essential-server/

@@ -20,7 +20,7 @@ Using a RemoteApp program is similar to using a local application. When you impl
 
 ## Step1 Another way
 1. install [RemoteApp Tool](http://www.kimknight.net/remoteapptool) on Server.
-2. Create a RemoteApp by RemoteApp Tool's user guides.
+2. Create a RemoteApp by RemoteApp Tool's user guides, then RemoteApp Tool will help you do Step1. 1-9
 
 ## Step2
 Add config in PRemoteM.

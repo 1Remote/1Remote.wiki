@@ -27,8 +27,8 @@ If you'd like to help out, please add your name and how we can contact you to th
 
 - Chinese
   - [x] [zh-CN](https://github.com/VShawn/PRemoteM/blob/dev/PRM.Core/Languages/zh-cn.json) (@[Shawn](https://github.com/VShawn))
-  - [x] zh-TW
-  - [x] zh-HK
+  - [ ] zh-TW
+  - [ ] zh-HK
 
 - Dutch
   - [ ] nl-BE
@@ -43,7 +43,7 @@ If you'd like to help out, please add your name and how we can contact you to th
   - [ ] ...
 
 - German
-  - [ ] [de-DE](https://github.com/VShawn/PRemoteM/blob/dev/PRM.Core/Languages/de-de.json)(@[NAV-Management](https://github.com/NAV-Management))
+  - [x] [de-DE](https://github.com/VShawn/PRemoteM/blob/dev/PRM.Core/Languages/de-de.json)(@[NAV-Management](https://github.com/NAV-Management))
   - [ ] ...
 
 - Italian

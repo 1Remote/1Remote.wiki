@@ -35,11 +35,11 @@ If you'd like to help out, please add your name and how we can contact you to th
   - [ ] nl-NL
 
 - English
-  - [x] [en-US](https://github.com/VShawn/PRemoteM/blob/dev/PRM.Core/Languages/en-us.json) (@[Shawn](https://github.com/VShawn))
+  - [x] [en-US](https://github.com/VShawn/PRemoteM/blob/dev/PRM.Core/Languages/en-us.json) (@[Shawn](https://github.com/VShawn) @[majkinetor](https://github.com/majkinetor) @[luki1412](https://github.com/luki1412))
   - [ ] ...
 
 - French
-  - [ ] fr-FR
+  - [ ] [fr-FR](https://github.com/VShawn/PRemoteM/blob/dev/PRM.Core/Languages/fr-fr.json) (@Vincent)
   - [ ] ...
 
 - German

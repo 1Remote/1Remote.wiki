@@ -2,7 +2,7 @@ It would be really awesome to offer **PRemoteM** in many different languages! So
 
 
 # How to?
-1. download [en-us.js](https://raw.githubusercontent.com/VShawn/PRemoteM/dev/PRM.Core/Languages/en-us.json)
+1. download [en-us.json](https://raw.githubusercontent.com/VShawn/PRemoteM/dev/PRM.Core/Languages/en-us.json)
 2. rename en-us.json to your [language code](https://en.wikipedia.org/wiki/Language_localisation).
 3. open json file, and translate it into new language.
 4. push new json file:

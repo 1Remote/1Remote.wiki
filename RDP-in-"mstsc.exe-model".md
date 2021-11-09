@@ -8,6 +8,23 @@ When our user using 2 monitors with different zoom ratios and wants goes to full
 
 Then we make PRemoteM check user's monitor resolution and zoom ratios before a multi-monitors full-screen rdp session start. If we found 2 monitors with different zoom ratios, a temp file 'xxxx.rdp' will be created and PRemoteM will call cmd command `mstsc.exe xxxx.rdp` to start the session.
 
+## Additional settings
+
+In the process of development, we found it in the `.rdp` file there are many settings that [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) can't access.
+
+such as:
+
+| setting | description |
+| ----- | --------- |
+| selectedmonitors:s:1,3 | When you connect three monitors, the setting allow you only uses the No. 1, 3 display to display the remote desktop. The 2nd display will continue to display your local desktop. |
+| redirectcomports:i:1 | Redirect the COM port of the local machine to the remote session.     |
+
+in PRemoteM :
+
+![image](https://user-images.githubusercontent.com/10143738/140915237-03f48bc5-6cc1-4a74-8614-873767b18acf.png)
+
+more settings：[Microsoft](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files) 
+
 
 # 简体中文
 
@@ -22,7 +39,6 @@ Then we make PRemoteM check user's monitor resolution and zoom ratios before a m
 ![image](https://user-images.githubusercontent.com/10143738/140897773-f4cedf2b-ce8b-4d17-8c08-b7c114548bda.png)
 
 因此 PRemoteM 在启动**多显示器全屏 rdp 会话**前，会检查客户端连接的显示器，若缩放率不一致，则会以命令行 `mstsc.exe xxxx.rdp` 的形式启动该 rdp 会话。
-
 
 ## 额外指令
 

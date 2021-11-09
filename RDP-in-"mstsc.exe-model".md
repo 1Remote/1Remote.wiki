@@ -34,5 +34,8 @@ Then we make PRemoteM check user's monitor resolution and zoom ratios before a m
 | selectedmonitors:s:1,3 | 当你外接了三台显示器，该指令运行你只使用其中的1、3号显示器显示远程桌面，2号显示器将继续显示你本机的桌面 |
 | redirectcomports:i:1 | 将本地机器的 COM 口重定向到远程会话中     |
 
+在 PRemoteM 中填写为：
+
+![image](https://user-images.githubusercontent.com/10143738/140913702-599391df-c71c-469c-a6af-528819d90d82.png)
 
 更多指令可参考：[Microsoft](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files) 

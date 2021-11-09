@@ -1,1 +1,38 @@
-Since 
+# English
+## What is "mstsc.exe model"
+In this model, rdp session will be start by run command `mstsc.exe xxxx.rdp` in cmd.
+
+## Why we need "mstsc.exe model" 
+
+When our user using 2 monitors with different zoom ratios and wants goes to full-all-screens, we didn't find a solution to handle this 2 different zoom ratios on [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control), and found that only mstsc.exe can do this.
+
+Then we make PRemoteM check user's monitor resolution and zoom ratios before a multi-monitors full-screen rdp session start. If we found 2 monitors with different zoom ratios, a temp file 'xxxx.rdp' will be created and PRemoteM will call cmd command `mstsc.exe xxxx.rdp` to start the session.
+
+
+# 简体中文
+
+## 什么是 "mstsc.exe model"
+
+在该模式下本程序将以命令行 `mstsc.exe xxxx.rdp` 的形式启动 rdp 远程会话
+
+## 为什么需要 "mstsc.exe model"
+
+我们发现当用户的主机存在两台缩放率不一致的显示器时，微软官方远程桌面控件 [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) 将无法使用正确的缩放率全屏显示远程会话。但系统自带的 mstsc.exe 程序却可以做到这一点。
+
+![image](https://user-images.githubusercontent.com/10143738/140897773-f4cedf2b-ce8b-4d17-8c08-b7c114548bda.png)
+
+因此 PRemoteM 在启动**多显示器全屏 rdp 会话**前，会检查客户端连接的显示器，若缩放率不一致，则会以命令行 `mstsc.exe xxxx.rdp` 的形式启动该 rdp 会话。
+
+
+## 额外指令
+
+在开发迭代的过程中，我们发现`.rdp`文件中有很多 [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) 无法控制的指令。
+
+例如：
+| 命令 | 作用    |
+| ----- | --------- |
+| selectedmonitors:s:1,3 | 当你外接了三台显示器，该指令运行你只使用其中的1、3号显示器显示远程桌面，2号显示器将继续显示你本机的桌面 |
+| redirectcomports:i:1 | 将本地机器的 COM 口重定向到远程会话中     |
+
+
+更多指令可参考：[Microsoft](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files) 

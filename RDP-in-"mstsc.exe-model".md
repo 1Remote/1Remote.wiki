@@ -19,7 +19,7 @@ such as:
 
 | setting | description |
 | ----- | --------- |
-| selectedmonitors:s:1,3 | When you connect three monitors, the setting allow you only uses the No. 1, 3 display to display the remote desktop. The 2nd display will continue to display your local desktop. |
+| selectedmonitors:s:0,2 | When you connect 3 monitors, the setting allow you only uses the No. 0, 2 display to display the remote desktop. The No.1 display will continue to display your local desktop. |
 | redirectcomports:i:1 | Redirect the COM port of the local machine to the remote session.     |
 
 in PRemoteM :
@@ -50,7 +50,7 @@ more settings：[Microsoft](https://docs.microsoft.com/en-us/windows-server/remo
 例如：
 | 命令 | 作用    |
 | ----- | --------- |
-| selectedmonitors:s:1,3 | 当你外接了三台显示器，该指令运行你只使用其中的1、3号显示器显示远程桌面，2号显示器将继续显示你本机的桌面 |
+| selectedmonitors:s:0,2 | 当你外接了 3 台显示器，该指令运行你只使用其中的 0、2 号显示器显示远程桌面，1 号显示器将继续显示你本机的桌面 |
 | redirectcomports:i:1 | 将本地机器的 COM 口重定向到远程会话中     |
 
 在 PRemoteM 中填写为：

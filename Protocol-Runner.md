@@ -47,4 +47,5 @@ winscp.exe ftps://username:password@ftp.example.com/
 
 7. 之后 SFTP 将通过 WinSCP 程序启动
 
-![image](https://user-images.githubusercontent.com/10143738/141077433-2dfbadef-fbc2-4c0c-b06f-e7ed980138c5.png)
+![image](https://user-images.githubusercontent.com/10143738/141077700-8ff4d6b4-3d80-4a31-8429-d5d198d53e2d.png)
+

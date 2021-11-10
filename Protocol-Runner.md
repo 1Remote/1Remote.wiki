@@ -1,3 +1,46 @@
-# Why
+# English
+***
+
+
+## What is Protocol Runner
 
 Although we provide some built-in runner for all protocols(MSTSC for RDP, KiTTY for ssh/telnet), we still assume that you want to use your favorite tools for your sessions. Annnd you can custom the protocol runner now!
+
+# 简体中文
+
+## 什么是 Protocol Runner
+
+所有的协议都是只是配置，启动会话时我们需要一个工具来将配置转化为会话，我们将这个工具叫做 Protocol Runner。例如 SSH 协议，目前 PRemoteM 内置了许多 Protocol Runner，RDP 的 Runner 基于 [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) 开发，SSH 的 Runner 是 [KiTTY](http://www.9bis.net/kitty/#!index.md), VNC 的 Runner 基于 [VNCSharp](https://github.com/humphd/VncSharp) 开发，SFTP 的 Runner 基于 [SSH.NET](https://github.com/sshnet/SSH.NET) 开发，FTP 的 Runner 基于 [FluentFTP](https://github.com/robinrodricks/FluentFTP) 开发...
+
+## 定制启动器
+
+现在，对部分协议 PRemoteM 支持自定义外置 Runner，前提是外部程序支持通过命令行传递参数。例如 SSH 协议中，PuTTY 可以通过命令 "putty.exe username@192.168.1.100 -pw mypassword"，启动一个 SSH 会话，因此 PuTTY 可以作为 PRemoteM 的外置 Runner。
+
+***
+
+现在展示如何定制自己的 Runner，我们将添加 WinSCP 作为 sftp 的 Runner
+
+
+> WinSCP 是一款开源图形化 SFTP 客户端，支持通过命令行
+``` 
+winscp.exe sftp://username:password@example.com:22/
+winscp.exe ftps://username:password@ftp.example.com/
+```
+
+1. 首先在你的电脑上安装 WinSCP 软件；
+2. 打开 PRemoteM 的设置界面，依次选择“协议” -> “SFTP” -> "＋"，并输入 Runner 名称；
+
+![image](https://user-images.githubusercontent.com/10143738/141071918-6c8ce283-f6c0-4c47-80d8-9f853707283a.png)
+
+3. 点击 “选择” 按钮，选择 WinSCP.exe 的程序路径
+4. 点击 “i” 按钮，查看弹出的全局变量名称
+
+![image](https://user-images.githubusercontent.com/10143738/141076456-881ffe90-3b29-45c9-b83c-355df73fc1a8.png)
+
+5. 将 WinSCP 命令行参数中对应的项目改为全局变量
+
+即 `sftp://username:password@example.com:22/` 改为 `sftp://%PRM_USER_NAME%:%PRM_PASSWORD%@%PRM_ADDRESS%:%PRM_PORT%` 
+
+6. 将命令参数填入输入框，然后在顶部下拉栏中把默认 Runner 改为 WinSCP 即可。
+
+![image](https://user-images.githubusercontent.com/10143738/141077060-2cbf0449-385d-4ae7-89b5-5ffa5fd76b91.png)

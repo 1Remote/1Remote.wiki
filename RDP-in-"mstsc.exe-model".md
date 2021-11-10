@@ -19,7 +19,7 @@ such as:
 
 | setting | description |
 | ----- | --------- |
-| selectedmonitors:s:0,2 | When you connect 3 monitors, the setting allow you only uses the No. 0, 2 display to display the remote desktop. The No.1 display will continue to display your local desktop. |
+| selectedmonitors:s:0,2 | When you connect 3 monitors, the setting allow you only uses the No. 0, 2 display to display the remote desktop. The No.1 display will continue to display your local desktop. cmd `mstsc /l` can see the number of the monitors |
 | redirectcomports:i:1 | Redirect the COM port of the local machine to the remote session.     |
 
 in PRemoteM :
@@ -45,12 +45,12 @@ more settings：[Microsoft](https://docs.microsoft.com/en-us/windows-server/remo
 
 ## 额外指令
 
-在开发迭代的过程中，我们发现`.rdp`文件中有很多 [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) 无法控制的指令。
+在开发迭代的过程中，我们发现 `.rdp` 文件中有很多 [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) 无法控制的指令。
 
 例如：
 | 命令 | 作用    |
 | ----- | --------- |
-| selectedmonitors:s:0,2 | 当你外接了 3 台显示器，该指令运行你只使用其中的 0、2 号显示器显示远程桌面，1 号显示器将继续显示你本机的桌面 |
+| selectedmonitors:s:0,2 | 当你外接了 3 台显示器，该指令运行你只使用其中的 0、2 号显示器显示远程桌面，1 号显示器将继续显示你本机的桌，显示器编号看通过指令 `mstsc /l` 查看 |
 | redirectcomports:i:1 | 将本地机器的 COM 口重定向到远程会话中     |
 
 在 PRemoteM 中填写为：

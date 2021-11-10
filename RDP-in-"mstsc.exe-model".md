@@ -26,8 +26,10 @@ in PRemoteM :
 
 ![image](https://user-images.githubusercontent.com/10143738/140915237-03f48bc5-6cc1-4a74-8614-873767b18acf.png)
 
-more settings：[Microsoft](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files) 
+more settings：
 
+- [Microsoft](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files) 
+- [2003/XP](https://docs.microsoft.com/en-us/troubleshoot/windows-server/remote/remote-desktop-protocol-settings)
 
 # 简体中文
 
@@ -57,4 +59,7 @@ more settings：[Microsoft](https://docs.microsoft.com/en-us/windows-server/remo
 
 ![image](https://user-images.githubusercontent.com/10143738/140913702-599391df-c71c-469c-a6af-528819d90d82.png)
 
-更多指令可参考：[Microsoft](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files) 
+更多指令可参考：
+
+- [Microsoft](https://docs.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files) 
+- [2003/XP](https://docs.microsoft.com/en-us/troubleshoot/windows-server/remote/remote-desktop-protocol-settings)

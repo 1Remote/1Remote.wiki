@@ -44,3 +44,7 @@ winscp.exe ftps://username:password@ftp.example.com/
 6. 将命令参数填入输入框，然后在顶部下拉栏中把默认 Runner 改为 WinSCP 即可。
 
 ![image](https://user-images.githubusercontent.com/10143738/141077060-2cbf0449-385d-4ae7-89b5-5ffa5fd76b91.png)
+
+7. 之后 SFTP 将通过 WinSCP 程序启动
+
+![image](https://user-images.githubusercontent.com/10143738/141077433-2dfbadef-fbc2-4c0c-b06f-e7ed980138c5.png)

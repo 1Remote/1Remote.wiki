@@ -1,3 +1,6 @@
+- [English](#English) 
+- [简体中文](#简体中文)
+
 # English
 ## What is "mstsc.exe model"
 In this model, rdp session will be start by run command `mstsc.exe xxxx.rdp` in cmd.

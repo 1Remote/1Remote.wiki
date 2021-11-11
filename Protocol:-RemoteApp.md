@@ -1,3 +1,6 @@
+- [English](#English) 
+- [简体中文](#简体中文)
+
 # English
 
 A RemoteApp program is an application installed on an RD Session Host server. Remote Desktop Connection (RDC) and the RD Session Host use Remote Desktop Protocol (RDP) to redirect screen information for just the application instead of the full session-based virtual desktop.

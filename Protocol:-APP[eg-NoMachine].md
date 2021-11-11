@@ -1,5 +1,9 @@
 ![NoMachine](https://www.nomachine.com/sites/all/themes/frontend/images/logo_footer.png)
 
+- [English](#English) 
+- [简体中文](#简体中文)
+
+
 # English
 
 ## Setup NoMachine

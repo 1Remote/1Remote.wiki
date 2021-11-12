@@ -18,7 +18,7 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 
 ## 特性
 
-- 支持 RDP, SSH, VNC, Telnet, (S)FTP, [RemoteApp](https://github.com/VShawn/PRemoteM/wiki/Protocol:-RemoteApp), [NoMachine 和外部程序嵌入](https://github.com/VShawn/PRemoteM/wiki/Protocol:-APP%5Beg-NoMachine%5D)
+- 支持 RDP, SSH, VNC, Telnet, (S)FTP, [RemoteApp](https://github.com/VShawn/PRemoteM/wiki/Protocol:-RemoteApp), [NoMachine 和外部程序嵌入](https://github.com/VShawn/PRemoteM/wiki/Protocol:-APP)
 - 快捷方便的远程会话启动器 (Alt + M)，支持拼音检索汉字
 - 支持 RDP 多显示器远程管理的第三方工具。(测试基于 **Win10 + 4k显示器*2** 远程至 **Win2016**)
 - 支持细节配置：如 tags、图标、连接前后执行脚本等（如 SSH 打开编译服务器后自动执行 make，编译完成后退出 SSH）

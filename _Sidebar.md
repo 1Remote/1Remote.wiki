@@ -8,4 +8,4 @@
 
 - More
   - [Privacy Policy](https://github.com/VShawn/PRemoteM/wiki/Privacy-Policy)
-  - [Security](https://github.com/VShawn/PRemoteM/wiki/Protocol:-RemoteApp)
+  - [Security](https://github.com/VShawn/PRemoteM/wiki/Security)

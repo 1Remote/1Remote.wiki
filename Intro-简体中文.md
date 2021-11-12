@@ -107,3 +107,9 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 <p align="center">
     <img src="https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/others/donate.jpg"/>
 </p>
+
+
+## Special thanks
+
+<a href="http://www.jetbrains.com/resharper/"><img src="http://www.tom-englert.de/Images/icon_ReSharper.png" alt="ReSharper" width="64" height="64" /></a>
+

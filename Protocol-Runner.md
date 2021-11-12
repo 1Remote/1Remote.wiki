@@ -20,7 +20,9 @@ Although we provide some built-in runner for all protocols(MSTSC for RDP, KiTTY 
 
 ***
 
-现在展示如何定制自己的 Runner，我们将添加 WinSCP 作为 sftp 的 Runner
+为演示如何定制自己的 Runner，我们将添加 WinSCP 作为 sftp 的 Runner
+
+其他可支持的 Runner 可参考：https://mremoteng.readthedocs.io/en/latest/external_tools_cheat_sheet.html
 
 
 > WinSCP 是一款开源图形化 SFTP 客户端，支持通过命令行

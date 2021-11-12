@@ -2,10 +2,10 @@
 - [简体中文](#简体中文)
 
 # English
-## What is "mstsc.exe model"
-In this model, rdp session will be start by run command `mstsc.exe xxxx.rdp` in cmd.
+## What is "mstsc.exe mode"
+In this mode, rdp session will be start by run command `mstsc.exe xxxx.rdp` in cmd.
 
-## Why we need "mstsc.exe model" 
+## Why we need "mstsc.exe mode" 
 
 When our user using 2 monitors with different sacle ratios and wants to go to full-all-screens, we didn't find a solution to handle this 2 different sacle ratios on [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control), and found that only mstsc.exe can do this.
 

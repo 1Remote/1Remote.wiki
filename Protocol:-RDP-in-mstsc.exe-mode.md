@@ -29,7 +29,8 @@ such as:
 
 in PRemoteM :
 
-![image](https://user-images.githubusercontent.com/10143738/142960353-c56012d3-4380-4c1a-a243-e11f91dcb823.png)
+![image](https://user-images.githubusercontent.com/10143738/142960445-1d5773e4-68d5-4761-b179-3ad3986ee0c7.png)
+
 
 
 more settings：

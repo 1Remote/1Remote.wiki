@@ -24,6 +24,8 @@ such as:
 | ----- | --------- |
 | selectedmonitors:s:0,2 | When you connect 3 monitors, the setting allow you only uses the No. 0, 2 display to display the remote desktop. The No.1 display will continue to display your local desktop. cmd `mstsc /l` can see the number of the monitors |
 | redirectcomports:i:1 | Redirect the COM port of the local machine to the remote session.     |
+| desktopwidth:i:800| Specifies the resolution width (in pixels) of the remote session to 800pix.     |
+| desktopheight:i:600 | Specifies the resolution height (in pixels) of the remote session to 600pix.     |
 
 in PRemoteM :
 

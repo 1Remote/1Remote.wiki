@@ -1,12 +1,65 @@
 - [English](#English) 
 - [简体中文](#简体中文)
-
+- [Known runners](#Known-runners)
 
 # English
 
 ## What is Protocol Runner
 
-Although we provide some built-in runner for all protocols(MSTSC for RDP, KiTTY for ssh/telnet), we still assume that you want to use your favorite tools for your sessions. Annnd you can custom the protocol runner now!
+We need some tolls to open the remote sessions, these tools we call the `Protocol Runner`.
+
+Currently, PRemoteM offering some built-in runner for all of the supported protocols:
+
+- RDP Runner based on [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control)
+- SSH Runner is [KiTTY](http://www.9bis.net/kitty/#!index.md),
+- VNC Runner based on [VNCSharp](https://github.com/humphd/VncSharp)
+- SFTP Runner based on [SSH.NET](https://github.com/sshnet/SSH.NET)
+- FTP Runner based on [FluentFTP](https://github.com/robinrodricks/FluentFTP) 
+
+Of course, you can also customize the initiator for some protocol
+
+## Customize your runner
+
+PRemoteM supports custom external `runner`, as long as the external program supports passing parameters through command line or environment variables, you can start them with PRemoteM.
+
+***
+
+### WinSCP
+
+To demonstrate, here we add WinSCP as a SFTP runner.
+
+> WinSCP is a free SFTP, SCP, Amazon S3, WebDAV, and FTP client for Windows, it can open new session through command line.
+``` 
+winscp.exe sftp://username:password@example.com:22/
+winscp.exe ftps://username:password@ftp.example.com/
+```
+
+1. First you have to install WinSCP on your computer;
+
+2. in setting page of PRemoteM，click `Protocol` -> `SFTP` -> `＋`，and input the name of your new Runner;
+
+![image](https://user-images.githubusercontent.com/10143738/143556878-7fb2e6fa-8ed9-47a9-8801-ac2f7883f64e.png)
+
+3. Click `select` button, select WinSCP.exe path
+
+4. Click `i` button, the Macros will be prompted.
+
+![image](https://user-images.githubusercontent.com/10143738/143556693-2d77080d-1d0e-4b22-a21f-74dc5a77831d.png)
+
+5. Set CMD parameter
+
+since the demo is `sftp://username:password@example.com:22/`
+
+then we set parameter to `sftp://%PRM_USERNAME%:%PRM_PASSWORD%@%PRM_HOSTNAME%:%PRM_PORT%` 
+
+6. Change the default Runner to WinSCP
+
+![image](https://user-images.githubusercontent.com/10143738/141077060-2cbf0449-385d-4ae7-89b5-5ffa5fd76b91.png)
+
+7. Then all the SFTP session will be opened by WinSCP
+
+![image](https://user-images.githubusercontent.com/10143738/141077700-8ff4d6b4-3d80-4a31-8429-d5d198d53e2d.png)
+
 
 # 简体中文
 
@@ -14,7 +67,7 @@ Although we provide some built-in runner for all protocols(MSTSC for RDP, KiTTY 
 
 启动会话时我们需要一个工具来将配置转化为会话，这个工具我们称之为 `Protocol Runner`。
 
-例如目前 PRemoteM 内置了许多 Protocol Runner
+例如目前 PRemoteM 内置了许多 `Protocol Runner`
 
 - RDP 的 Runner 基于 [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) 开发
 - SSH 的 Runner 是 [KiTTY](http://www.9bis.net/kitty/#!index.md),
@@ -32,12 +85,12 @@ Although we provide some built-in runner for all protocols(MSTSC for RDP, KiTTY 
 
 ***
 
+### WinSCP
+
 为演示如何定制自己的 Runner，我们将添加 WinSCP 作为 sftp 的 Runner
 
-其他可支持的 Runner 可参考：https://mremoteng.readthedocs.io/en/latest/external_tools_cheat_sheet.html
 
-
-> WinSCP 是一款开源图形化 SFTP 客户端，支持通过命令行
+> WinSCP 是一款开源图形化 SFTP 客户端，支持通过命令行开启会话
 ``` 
 winscp.exe sftp://username:password@example.com:22/
 winscp.exe ftps://username:password@ftp.example.com/
@@ -45,11 +98,13 @@ winscp.exe ftps://username:password@ftp.example.com/
 
 1. 首先在你的电脑上安装 WinSCP 软件；
 
-2. 打开 PRemoteM 的设置界面，依次选择“协议” -> “SFTP” -> "＋"，并输入 Runner 名称；
+2. 打开 PRemoteM 的设置界面，依次选择`协议` -> “SFTP” -> "＋"，并输入 Runner 名称；
 
 ![image](https://user-images.githubusercontent.com/10143738/141071918-6c8ce283-f6c0-4c47-80d8-9f853707283a.png)
 
+
 3. 点击 “选择” 按钮，选择 WinSCP.exe 的程序路径
+
 4. 点击 “i” 按钮，查看弹出的全局变量名称
 
 ![image](https://user-images.githubusercontent.com/10143738/141076456-881ffe90-3b29-45c9-b83c-355df73fc1a8.png)
@@ -60,14 +115,14 @@ winscp.exe ftps://username:password@ftp.example.com/
 
 6. 将命令参数填入输入框，然后在顶部下拉栏中把默认 Runner 改为 WinSCP 即可。
 
-![image](https://user-images.githubusercontent.com/10143738/141077060-2cbf0449-385d-4ae7-89b5-5ffa5fd76b91.png)
+![image](https://user-images.githubusercontent.com/10143738/143555985-c00658d8-c570-4486-8ad1-09d692986b16.png)
 
 7. 之后 SFTP 将通过 WinSCP 程序启动
 
 ![image](https://user-images.githubusercontent.com/10143738/141077700-8ff4d6b4-3d80-4a31-8429-d5d198d53e2d.png)
 
 
-# Known runner
+# Known runners
 
 here are some supported runner we found:
 

@@ -36,9 +36,11 @@ winscp.exe ftps://username:password@ftp.example.com/
 
 1. First you have to install WinSCP on your computer;
 
-2. in setting page of PRemoteM，click `Protocol` -> `SFTP` -> `＋`，and input the name of your new Runner;
+2. In the setting page of PRemoteM，click `Protocol` -> `SFTP` -> `＋`, and input the name of your new Runner;
 
 ![image](https://user-images.githubusercontent.com/10143738/143556878-7fb2e6fa-8ed9-47a9-8801-ac2f7883f64e.png)
+
+![image](https://user-images.githubusercontent.com/10143738/143557534-561371a4-a1a8-487b-abf0-448454bcc6ff.png)
 
 3. Click `select` button, select WinSCP.exe path
 

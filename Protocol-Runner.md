@@ -12,11 +12,23 @@ Although we provide some built-in runner for all protocols(MSTSC for RDP, KiTTY 
 
 ## 什么是 Protocol Runner
 
-所有的协议都是只是配置，启动会话时我们需要一个工具来将配置转化为会话，我们将这个工具叫做 Protocol Runner。例如 SSH 协议，目前 PRemoteM 内置了许多 Protocol Runner，RDP 的 Runner 基于 [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) 开发，SSH 的 Runner 是 [KiTTY](http://www.9bis.net/kitty/#!index.md), VNC 的 Runner 基于 [VNCSharp](https://github.com/humphd/VncSharp) 开发，SFTP 的 Runner 基于 [SSH.NET](https://github.com/sshnet/SSH.NET) 开发，FTP 的 Runner 基于 [FluentFTP](https://github.com/robinrodricks/FluentFTP) 开发...
+启动会话时我们需要一个工具来将配置转化为会话，这个工具我们称之为 `Protocol Runner`。
+
+例如目前 PRemoteM 内置了许多 Protocol Runner
+
+- RDP 的 Runner 基于 [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control) 开发
+- SSH 的 Runner 是 [KiTTY](http://www.9bis.net/kitty/#!index.md),
+- VNC 的 Runner 基于 [VNCSharp](https://github.com/humphd/VncSharp) 开发
+- SFTP 的 Runner 基于 [SSH.NET](https://github.com/sshnet/SSH.NET) 开发
+- FTP 的 Runner 基于 [FluentFTP](https://github.com/robinrodricks/FluentFTP) 开发...
+
+当然你也可以为某些协议自定义启动器
 
 ## 定制启动器
 
-现在，对部分协议 PRemoteM 支持自定义外置 Runner，前提是外部程序支持通过命令行传递参数。例如 SSH 协议中，PuTTY 可以通过命令 "putty.exe username@192.168.1.100 -pw mypassword"，启动一个 SSH 会话，因此 PuTTY 可以作为 PRemoteM 的外置 Runner。
+现在，PRemoteM 支持自定义外部 `Runner`，只要外部程序支持通过命令行或环境变量传递参数，你就可以用 PRemoteM 来启动它们。
+
+例如 SSH 协议中，PuTTY 可以通过命令 "putty.exe username@192.168.1.100 -pw mypassword"，启动一个 SSH 会话，因此 PuTTY 可以作为 PRemoteM 的外置 Runner。
 
 ***
 
@@ -32,6 +44,7 @@ winscp.exe ftps://username:password@ftp.example.com/
 ```
 
 1. 首先在你的电脑上安装 WinSCP 软件；
+
 2. 打开 PRemoteM 的设置界面，依次选择“协议” -> “SFTP” -> "＋"，并输入 Runner 名称；
 
 ![image](https://user-images.githubusercontent.com/10143738/141071918-6c8ce283-f6c0-4c47-80d8-9f853707283a.png)
@@ -43,7 +56,7 @@ winscp.exe ftps://username:password@ftp.example.com/
 
 5. 将 WinSCP 命令行参数中对应的项目改为全局变量
 
-即 `sftp://username:password@example.com:22/` 改为 `sftp://%PRM_USER_NAME%:%PRM_PASSWORD%@%PRM_ADDRESS%:%PRM_PORT%` 
+即 `sftp://username:password@example.com:22/` 改为 `sftp://%PRM_USERNAME%:%PRM_PASSWORD%@%PRM_HOSTNAME%:%PRM_PORT%` 
 
 6. 将命令参数填入输入框，然后在顶部下拉栏中把默认 Runner 改为 WinSCP 即可。
 
@@ -53,3 +66,17 @@ winscp.exe ftps://username:password@ftp.example.com/
 
 ![image](https://user-images.githubusercontent.com/10143738/141077700-8ff4d6b4-3d80-4a31-8429-d5d198d53e2d.png)
 
+
+# Known runner
+
+here are some supported runner we found:
+
+
+| APP           | Type | Arguments                                                                                                                      |
+| ------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------ |
+| WinSCP        | SFTP | sftp://%PRM_USER_NAME%:%PRM_PASSWORD%@%PRM_ADDRESS%:%PRM_PORT%                                                                 |
+| FileZilla FTP | SFTP | sftp://%PRM_USERNAME%:%PRM_PASSWORD%@%PRM_HOSTNAME%                                                                            |
+| FileZilla FTP | FTP  | ftp://%PRM_USERNAME%:%PRM_PASSWORD%@%PRM_HOSTNAME%                                                                             |
+| Kitty         | SSH  | -ssh %PRM_HOSTNAME% -P %PRM_PORT% -l %PRM_USER_NAME% -pw %PRM_PASSWORD% -%PRM_SSH_VERSION% -cmd ""%PRM_STARTUP_AUTO_COMMAND%"" |
+| TightVNC      | VNC  | %PRM_HOSTNAME%::%PRM_PORT% -password=%PRM_PASSWORD% -scale=auto                                                                |
+| UltraVNC      | VNC  | %PRM_HOSTNAME%:%PRM_PORT% -password %PRM_PASSWORD%                                                                             |

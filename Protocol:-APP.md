@@ -1,3 +1,7 @@
+The APP protocol allows you to start an external EXE program using PRemoteM.
+
+Here are some examples of using the App protocol, you can also customize the required startup configuration according to your own needs.
+
 APP 协议允许你使用 PRemoteM 启动一个外部 exe 程序。
 
 以下是一些使用 APP 协议的例子，你还可以根据自己的需求定制所需的启动配置。

@@ -3,12 +3,11 @@
 - [English](#English) 
 - [简体中文](#简体中文)
 
+The APP protocol allows you to start an external EXE program using PRemoteM.
 
 # English
 
 ## Setup NoMachine
-
-[Getting started with NoMachine](https://www.nomachine.com/getting-started-with-nomachine)
 
 [Getting started with NoMachine](https://www.nomachine.com/getting-started-with-nomachine)
 

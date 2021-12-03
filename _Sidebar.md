@@ -1,5 +1,3 @@
-- [Help wanted: Translation](https://github.com/VShawn/PRemoteM/wiki/Help-wanted:-Translation)
-
 - Protocols
   - [RDP in mstsc.exe mode](https://github.com/VShawn/PRemoteM/wiki/Protocol:-RDP-in-mstsc.exe-mode)
   - [APP](https://github.com/VShawn/PRemoteM/wiki/Protocol:-APP)
@@ -11,3 +9,4 @@
 - Others
   - [Privacy Policy](https://github.com/VShawn/PRemoteM/wiki/Privacy-Policy)
   - [Security](https://github.com/VShawn/PRemoteM/wiki/Security)
+  - [Help wanted: Translation](https://github.com/VShawn/PRemoteM/wiki/Help-wanted:-Translation)

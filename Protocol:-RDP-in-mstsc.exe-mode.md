@@ -29,7 +29,7 @@ such as:
 
 in PRemoteM :
 
-![image](https://user-images.githubusercontent.com/10143738/142960445-1d5773e4-68d5-4761-b179-3ad3986ee0c7.png)
+![image](https://user-images.githubusercontent.com/10143738/144799826-2097834d-6e74-4ec2-af99-ff96be8309e5.png)
 
 
 more settings：
@@ -65,7 +65,9 @@ more settings：
 
 在 PRemoteM 中填写为：
 
-![image](https://user-images.githubusercontent.com/10143738/142960445-1d5773e4-68d5-4761-b179-3ad3986ee0c7.png)
+![image](https://user-images.githubusercontent.com/10143738/144799826-2097834d-6e74-4ec2-af99-ff96be8309e5.png)
+
+
 
 
 更多指令可参考：

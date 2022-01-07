@@ -72,14 +72,6 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 </p>
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/sFtp/sftpdemo2.jpg" width="400"/>
-</p>
-
-<p align="center">
-    ↑ SFTP/FTP
-</p>
-
-<p align="center">
     <img src="https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/multi-screen.jpg" width="500"/>
 </p>
 

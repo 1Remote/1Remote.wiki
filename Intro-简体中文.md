@@ -25,7 +25,9 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 - 多语言、主题、可分离的用户界面
 - [可从 mRemoteNG 迁移会话](https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/Migrate.jpg)
 - [基于 RSA 的敏感数据保护](https://github.com/VShawn/PRemoteM/wiki/Security)
+- 可自定义启动器，在 sFTP、VNC 等协议中，你可以用自己喜欢的程序来替换内置程序。[wiki](https://github.com/VShawn/PRemoteM/wiki/Protocol-Runner)
 - 绿色无需安装 - Exe 版本下载解包即可，不需要执行任何安装操作
+
 
 ## 安装
 
@@ -38,16 +40,19 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 - [Windows10 17763 and above](https://support.lenovo.com/us/en/solutions/ht502786)
 - [.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48)
   
-### [快速开始](https://github.com/VShawn/PRemoteM/wiki/Quick-start)
+### 快速开始
 
+1. 运行 PRemote.exe.
+
+2. 点击 "+" 按钮新增远程服务器信息
+
+3. 默认快捷键 <kbd>Alt</kbd> + <kbd>M</kbd> 可打开快速启动器，键入关键字并回车以启动远程会话
 
 ## Overview
 
-<p  align="center">
-	<img  src="https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/maindemo.png" width="800"/>
+<p align="center">
+	<img src="https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/maindemo.png" width="800"/>
 </p>
-
-### 其他
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/quickstart.gif" width="400"/>
@@ -91,6 +96,14 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
     ↑ RemoteApp via RDP
 </p>
 
+<p align="center">
+    <img src="https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/Runner/vnc_runners.jpg" width="800"/>
+</p>
+
+<p align="center">
+    ↑ 自定义启动器
+</p>
+
 4. [Join DEV](DEVELOP.md)
 
 
@@ -102,7 +115,7 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 3. [帮买点霸王防脱](#欢迎捐赠)
 4. [参与开发](https://github.com/VShawn/PRemoteM/blob/dev/DEVELOP.md)
 
-## 欢迎捐赠
+## 欢迎捐咖啡
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/VShawn/PRemoteM/Doc/DocPic/others/donate.jpg"/>

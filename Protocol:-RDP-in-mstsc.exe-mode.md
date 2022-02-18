@@ -58,7 +58,7 @@ more settings：
 例如：
 | 命令 | 作用    |
 | ----- | --------- |
-| selectedmonitors:s:0,2 | 当你外接了 3 台显示器，该指令运行你只使用其中的 0、2 号显示器显示远程桌面，1 号显示器将继续显示你本机的桌，显示器编号看通过指令 `mstsc /l` 查看 |
+| selectedmonitors:s:0,2 | 当你外接了 3 台显示器，该指令允许你只使用其中的 0、2 号显示器显示远程桌面，1 号显示器将继续显示你本机的桌，显示器编号看通过指令 `mstsc /l` 查看 |
 | redirectcomports:i:1 | 将本地机器的 COM 口重定向到远程会话中     |
 | desktopwidth:i:800| 设置窗口宽度为 800pix    |
 | desktopheight:i:600 | 设置窗口宽度为 600pix    |

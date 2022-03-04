@@ -4,7 +4,7 @@
     - [Chrome](https://github.com/VShawn/PRemoteM/wiki/Protocol:-APP:-Chrome)
     - [NoMachine](https://github.com/VShawn/PRemoteM/wiki/Protocol:-APP:-NoMachine)
     - [Windows explorer](https://github.com/VShawn/PRemoteM/wiki/Protocol:-APP:-Explorer)
-  - [RemoteApp](https://github.com/VShawn/PRemoteM/wiki/Protocol-Runner)
+  - [RemoteApp](https://github.com/VShawn/PRemoteM/wiki/Protocol:-RemoteApp)
 
 - [Protocol Runner](https://github.com/VShawn/PRemoteM/wiki/Protocol-Runner)
 

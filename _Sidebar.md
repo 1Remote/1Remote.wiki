@@ -12,3 +12,4 @@
   - [Privacy Policy](https://github.com/VShawn/PRemoteM/wiki/Privacy-Policy)
   - [Security](https://github.com/VShawn/PRemoteM/wiki/Security)
   - [Help wanted: Translation](https://github.com/VShawn/PRemoteM/wiki/Help-wanted:-Translation)
+  - [Buy a coffee](https://github.com/VShawn/PRemoteM/wiki/Buy-a-coffee)

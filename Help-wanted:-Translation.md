@@ -62,6 +62,9 @@ If you'd like to help out, please add your name and how we can contact you to th
   - [ ] es-AR
   - [ ] ...
 
+- Portuguese
+  - [x] pt-BR (@[KernelGM](https://github.com/KernelGM))
+
 - Swedish
   - [ ] sv-SE
 

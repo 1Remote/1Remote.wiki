@@ -11,7 +11,7 @@ You can export the configured Runner and post it to issue or my email. I will in
 
 [share by issue](https://github.com/VShawn/PRemoteM/issues/new?assignees=VShawn&labels=area-config&template=runner_sharing.md&title=)
 
-[mail to me](mailto:mailto:veckshawn@gmail.com?Subject=share_runner)
+[mail to me](mailto:veckshawn@gmail.com?Subject=share_runner)
 
 # 简体中文
 

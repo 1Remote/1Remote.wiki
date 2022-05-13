@@ -24,4 +24,4 @@ You can export the configured Runner and post it to issue or my email. I will in
 
 [通过 issue 分享](https://github.com/VShawn/PRemoteM/issues/new?assignees=VShawn&labels=area-config&template=runner_sharing.md&title=)
 
-[通过邮件分享](mailto:mailto:veckshawn@gmail.com?Subject=share_runner)
+[通过邮件分享](mailto:veckshawn@gmail.com?Subject=share_runner)

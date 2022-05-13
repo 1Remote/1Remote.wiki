@@ -5,6 +5,7 @@
     - [NoMachine](https://github.com/VShawn/PRemoteM/wiki/Protocol:-APP:-NoMachine)
     - [Windows explorer](https://github.com/VShawn/PRemoteM/wiki/Protocol:-APP:-Explorer)
   - [RemoteApp](https://github.com/VShawn/PRemoteM/wiki/Protocol:-RemoteApp)
+  - [Share your favorite runner] (https://github.com/VShawn/PRemoteM/wiki/Share-your-favorite-runner)
 
 - [Protocol Runner](https://github.com/VShawn/PRemoteM/wiki/Protocol-Runner)
 

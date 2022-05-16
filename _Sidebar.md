@@ -1,16 +1,16 @@
 - Protocols
-  - [RDP in mstsc.exe mode](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-RDP-in-mstsc.exe-mode)
-  - [APP](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-APP)
-    - [Chrome](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-APP--Chrome)
-    - [NoMachine](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-APP-NoMachine)
-    - [Windows explorer](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D--APP-Windows-Explorer)
-  - [RemoteApp](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-RemoteApp)
-  - [Share your favorite runner](https://github.com/OneRemote/PRemoteM/wiki/Share-your-favorite-runner)
+  - [RDP in mstsc.exe mode](./%5BProtocol%5D-RDP-in-mstsc.exe-mode)
+  - [APP](./%5BProtocol%5D-APP)
+    - [Chrome](./%5BProtocol%5D-APP--Chrome)
+    - [NoMachine](./%5BProtocol%5D-APP-NoMachine)
+    - [Windows explorer](./%5BProtocol%5D--APP-Windows-Explorer)
+  - [RemoteApp](./%5BProtocol%5D-RemoteApp)
+  - [Share your favorite runner](./Share-your-favorite-runner)
 
-- [Protocol Runner](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D--Protocol-Runners)
+- [Protocol Runner](./%5BProtocol%5D--Protocol-Runners)
 
 - Others
-  - [Privacy Policy](https://github.com/OneRemote/PRemoteM/wiki/Privacy-Policy)
-  - [Security](https://github.com/OneRemote/PRemoteM/wiki/Security)
-  - [Help wanted: Translation](https://github.com/OneRemote/PRemoteM/wiki/Help-wanted:-Translation)
-  - [Buy a coffee](https://github.com/OneRemote/PRemoteM/wiki/Buy-a-coffee)
+  - [Privacy Policy](./Privacy-Policy)
+  - [Security](./Security)
+  - [Help wanted: Translation](./Help-wanted-Translation)
+  - [Buy a coffee](./Buy-a-coffee)

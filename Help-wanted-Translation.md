@@ -28,7 +28,7 @@ If you'd like to help out, please add your name and how we can contact you to th
 
 - Chinese
 
-  - [x] [zh-CN](https://github.com/OneRemote/PRemoteM/blob/dev/PRM.Core/Languages/zh-cn.json) (@[Shawn](https://github.com/VShawn))
+  - [x] [zh-CN](../blob/dev/PRemoteM/Resources/Languages/zh-cn.json) (@[Shawn](https://github.com/VShawn))
   - [ ] zh-TW
   - [ ] zh-HK
 
@@ -39,17 +39,17 @@ If you'd like to help out, please add your name and how we can contact you to th
 
 - English
 
-  - [x] [en-US](https://github.com/OneRemote/PRemoteM/blob/dev/PRM.Core/Languages/en-us.json) (@[Shawn](https://github.com/VShawn) @[majkinetor](https://github.com/majkinetor) @[luki1412](https://github.com/luki1412))
+  - [x] [en-US](../blob/dev/PRemoteM/Resources/Languages/en-us.json) (@[Shawn](https://github.com/VShawn) @[majkinetor](https://github.com/majkinetor) @[luki1412](https://github.com/luki1412))
   - [ ] ...
 
 - French
 
-  - [ ] [fr-FR](https://github.com/OneRemote/PRemoteM/blob/dev/PRM.Core/Languages/fr-fr.json) (@Vincent)
+  - [ ] [fr-FR](../blob/dev/PRemoteM/Resources/Languages/fr-fr.json) (@Vincent)
   - [ ] ...
 
 - German
 
-  - [x] [de-DE](https://github.com/OneRemote/PRemoteM/blob/dev/PRM.Core/Languages/de-de.json)(@[NAV-Management](https://github.com/NAV-Management))
+  - [x] [de-DE](../blob/dev/PRemoteM/Resources/Languages/de-de.json)(@[NAV-Management](https://github.com/NAV-Management))
   - [ ] ...
 
 - Italian

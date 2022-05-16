@@ -1,1 +1,1 @@
-Moved to [https://github.com/VShawn/PRemoteM/wiki/Protocol:-RemoteApp](./Protocol:-RemoteApp)
+Moved to [https://github.com/VShawn/PRemoteM/wiki/Protocol:-RemoteApp](./%5BProtocol%5D-RemoteApp)

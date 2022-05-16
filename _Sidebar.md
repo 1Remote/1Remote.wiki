@@ -1,13 +1,13 @@
 - Protocols
-  - [RDP in mstsc.exe mode](https://github.com/OneRemote/PRemoteM/wiki/Protocol:-RDP-in-mstsc.exe-mode)
-  - [APP](https://github.com/OneRemote/PRemoteM/wiki/Protocol:-APP)
-    - [Chrome](https://github.com/OneRemote/PRemoteM/wiki/Protocol:-APP:-Chrome)
-    - [NoMachine](https://github.com/OneRemote/PRemoteM/wiki/Protocol:-APP:-NoMachine)
-    - [Windows explorer](https://github.com/OneRemote/PRemoteM/wiki/Protocol:-APP:-Explorer)
-  - [RemoteApp](https://github.com/OneRemote/PRemoteM/wiki/Protocol:-RemoteApp)
+  - [RDP in mstsc.exe mode](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-RDP-in-mstsc.exe-mode)
+  - [APP](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-APP)
+    - [Chrome](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-APP--Chrome)
+    - [NoMachine](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-APP-NoMachine)
+    - [Windows explorer](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D--APP-Windows-Explorer)
+  - [RemoteApp](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D-RemoteApp)
   - [Share your favorite runner](https://github.com/OneRemote/PRemoteM/wiki/Share-your-favorite-runner)
 
-- [Protocol Runner](https://github.com/OneRemote/PRemoteM/wiki/Protocol-Runner)
+- [Protocol Runner](https://github.com/OneRemote/PRemoteM/wiki/%5BProtocol%5D--Protocol-Runners)
 
 - Others
   - [Privacy Policy](https://github.com/OneRemote/PRemoteM/wiki/Privacy-Policy)

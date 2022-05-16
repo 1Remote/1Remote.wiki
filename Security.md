@@ -1,4 +1,4 @@
-- [English](#English) 
+- [English](#English)
 - [简体中文](#简体中文)
 
 ` A chain is only as strong as it's weakest link is a metaphor`
@@ -18,6 +18,7 @@ Since this program is a resident background app that starts a session through th
 Therefore we only provide the RSA encryption for database (account, password, etc.), and it is recommended to enable hard disk encryption (like [Bitlocker](https://docs.microsoft.com/en-us/windows/security/information-protection/)etc.). This is to ensure that when the PRemoteM database is leaked or even the computer hard disk is cracked physically, the theft will still get notthings.
 
 #### Note
+
 **That the encryption function is disabled by default, you need to manually create your own RSA key in the settings to enable the encryption function.**
 
 A more recommended approach is to keep the database and key in a encrypted USB flash drive, and insert that USB flash drive before opening the software.
@@ -35,7 +36,7 @@ A more recommended approach is to keep the database and key in a encrypted USB f
 2. click <kbd>Encrypt</kbd> button and select a proper place to store your **Key File**.
 
 <p align="center">
-    <img src="https://github.com/VShawn/PRemoteM/raw/Doc/DocPic/Encryption.jpg" width="300"/>
+    <img src="https://github.com/OneRemote/PRemoteM/raw/Doc/DocPic/Encryption.jpg" width="300"/>
 </p>
 
 # 简体中文
@@ -53,9 +54,10 @@ PRemoteM 设计的初衷在于希望用户能随时随地快速地开启新的�
 于是我们只提供了数据库的的 RSA 加密功能（账号、密码等），同时推荐开启硬盘加密(like [Bitlocker](https://docs.microsoft.com/en-us/windows/security/information-protection/)etc.) 。以确保 PRemoteM 数据库被泄露，或计算机硬盘遭到物理破解时，盗窃者依旧无法获取到其中的机密。
 
 #### 注意
+
 **RSA 加密功能默认关闭，你需要在设置中手动创建自己的 RSA 密钥，开启加密功能。**
 
-一个较为推荐的做法是把数据库和密钥防在随身的加密U盘中，每次开启软件前先插入该U盘。
+一个较为推荐的做法是把数据库和密钥防在随身的加密 U 盘中，每次开启软件前先插入该 U 盘。
 
 ### 总结
 
@@ -64,7 +66,7 @@ PRemoteM 设计的初衷在于希望用户能随时随地快速地开启新的�
 - (**推荐**) 使用 RSA 加密保护你的数据。
 - 同时要妥善保管你的 RSA 解密密钥。
 
-### 附录：如何开启RSA加密
+### 附录：如何开启 RSA 加密
 
 设置方法：
 
@@ -72,5 +74,5 @@ PRemoteM 设计的初衷在于希望用户能随时随地快速地开启新的�
 2. 点击 <kbd>生成加密</kbd> 按钮后，你的数据将被加密，请将生成的**私钥**妥善保管.
 
 <p align="center">
-    <img src="https://github.com/VShawn/PRemoteM/raw/Doc/DocPic/Encryption.jpg" width="300"/>
+    <img src="https://github.com/OneRemote/PRemoteM/raw/Doc/DocPic/Encryption.jpg" width="300"/>
 </p>

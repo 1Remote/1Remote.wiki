@@ -2,14 +2,14 @@ It would be really awesome to offer **PRemoteM** in many different languages! So
 
 # How to?
 
-1. download [en-us.json](https://raw.githubusercontent.com/OneRemote/PRemoteM/dev/PRM.Core/Languages/en-us.json)
-2. rename en-us.json to your [language code](https://en.wikipedia.org/wiki/Language_localisation).
-3. open json file, and translate it into new language.
-4. push new json file:
+1. download [glossary](https://raw.githubusercontent.com/OneRemote/PRemoteM/dev/PRM.Core/Languages/en-us.json)
+2. open the glossary by Excel or something.
+3. Add a new cloumn for your new language & Fill in the blanks.
+4. push the glossary file back:
 
-   1. send the new file to me(singlex@foxmail.com)
+   1. send the new file to me(veckshawn@gmail.com)
 
-   2. (recommend) or fork the project, git add new language file, push it and start a new pull requests.
+   2. (recommend) or fork the project and start a new pull requests.
 
 # Currrent contributors
 
@@ -59,7 +59,7 @@ If you'd like to help out, please add your name and how we can contact you to th
 
 - Japanese
 
-  - [ ] ja-JP
+  - [x] ja-JP VShawn by Google translate.
 
 - Korean
 

@@ -2,7 +2,7 @@ It would be really awesome to offer **PRemoteM** in many different languages! So
 
 # How to?
 
-1. download [glossary](https://raw.githubusercontent.com/1Remote/PRemoteM/dev/PRM.Core/Languages/en-us.json)
+1. download [glossary](https://github.com/1Remote/PRemoteM/blob/dev_net6/Ui/Resources/Languages/glossary_for_PRemoteM.csv)
 2. open the glossary by Excel or something.
 3. Add a new cloumn for your new language & Fill in the blanks.
 4. push the glossary file back:

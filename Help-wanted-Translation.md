@@ -7,9 +7,17 @@ It would be really awesome to offer **PRemoteM** in many different languages! So
 3. Add a new cloumn for your new language & Fill in the blanks.
 4. push the glossary file back:
 
+Note: don't edit .xaml files directly, they are only disposable (see https://github.com/1Remote/PRemoteM/commit/d03ab3b989e096a295f2a2ec1829862b20642f66) renders from glossary csv file.
+
+There is also python scrip to help you translate from English here: [glossary_maker.py](https://github.com/1Remote/PRemoteM/blob/dev_net6/Ui/Resources/Languages/glossary_maker.py)
+
    1. send the new file to me(veckshawn@gmail.com)
 
    2. (recommend) or fork the project and start a new pull requests.
+
+If you want to have .xaml file rendered too:
+Once you done the edit of [glossary](https://github.com/1Remote/PRemoteM/blob/dev_net6/Ui/Resources/Languages/glossary_for_PRemoteM.csv) then run the script [run_google_translate.bat](https://github.com/1Remote/PRemoteM/blob/dev_net6/Ui/Resources/Languages/run_google_translate.bat), and it will create a new resource file for you.
+
 
 # Currrent contributors
 

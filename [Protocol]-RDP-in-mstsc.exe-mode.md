@@ -7,11 +7,11 @@ In this mode, rdp session will be start by run command `mstsc.exe xxxx.rdp` in c
 
 ## Why we need "mstsc.exe mode" 
 
-When our user using 2 monitors with different sacle ratios and wants to go to full-all-screens, we didn't find a solution to handle this 2 different sacle ratios on [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control), and found that only mstsc.exe can do this.
+When our user using 2 monitors with different scale ratios and wants to go to full-all-screens, we didn't find a solution to handle this 2 different scale ratios on [Remote Desktop ActiveX control](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-activex-control), and found that only mstsc.exe can do this.
 
 ![image](https://user-images.githubusercontent.com/10143738/141026263-f92a6fab-cf0e-456a-82a8-58482e338446.png)
 
-Then we make PRemoteM check user's monitor resolution and sacle ratios before a multi-monitors full-screen rdp session start. If we found 2 monitors with different sacle ratios, a temp file 'xxxx.rdp' will be created and PRemoteM will call cmd command `mstsc.exe xxxx.rdp` to start the session.
+Then we make PRemoteM check user's monitor resolution and scale ratios before a multi-monitors full-screen rdp session start. If we found 2 monitors with different scale ratios, a temp file 'xxxx.rdp' will be created and PRemoteM will call cmd command `mstsc.exe xxxx.rdp` to start the session.
 
 
 ## Additional settings

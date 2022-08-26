@@ -12,14 +12,14 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 
 ## 特性
 
-- 支持 RDP, SSH, VNC, Telnet, (S)FTP, [RemoteApp](./Protocol:-RemoteApp), [NoMachine 和外部程序嵌入](./Protocol:-APP)
+- 支持 RDP, SSH, VNC, Telnet, (S)FTP, [RemoteApp](./%5BProtocol%5D-RemoteApp), [NoMachine 和外部程序嵌入](./%5BProtocol%5D-APP)
 - 快捷方便的远程会话启动器 (Alt + M)，支持拼音检索汉字
 - 支持 RDP 多显示器远程管理的第三方工具。(测试基于 **Win10 + 4k 显示器\*2** 远程至 **Win2016**)
 - 支持细节配置：如 tags、图标、连接前后执行脚本等（如 SSH 打开编译服务器后自动执行 make，编译完成后退出 SSH）
 - 多语言、主题、可分离的用户界面
 - [可从 mRemoteNG 迁移会话](https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/Migrate.jpg)
 - [基于 RSA 的敏感数据保护](./Security)
-- 可自定义启动器，在 sFTP、VNC 等协议中，你可以用自己喜欢的程序来替换内置程序。[wiki](./Protocol-Runner)
+- 可自定义启动器，在 sFTP、VNC 等协议中，你可以用自己喜欢的程序来替换内置程序。[wiki](./%5BProtocol%5D--Protocol-Runners)
 - 绿色无需安装 - Exe 版本下载解包即可，不需要执行任何安装操作
 
 ## 安装
@@ -31,11 +31,11 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 ### 系统要求
 
 - [Windows10 17763 and above](https://support.lenovo.com/us/en/solutions/ht502786)
-- [.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48)
+- [.NET 6 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime)
 
 ### 快速开始
 
-1. 运行 PRemote.exe.
+1. 运行 PRemoteM.exe.
 
 2. 点击 "+" 按钮新增远程服务器信息
 
@@ -87,15 +87,14 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
     ↑ 自定义启动器
 </p>
 
-4. [Join DEV](DEVELOP.md)
 
 ## 帮助改进项目
 
 若你有意愿参与到 **PRemoeM**, 的改进，这些是你可以做的：
 
 1. 给个 star 让更多人看到这个项目.
-2. [帮助翻译](./Help-wanted:-Translation)
-3. [帮买点霸王防脱](#欢迎捐赠)
+2. [帮助翻译](https://github.com/1Remote/PRemoteM/wiki/Help-wanted-Translation)
+3. [捐赠赞助本项目](#欢迎捐咖啡)
 4. [参与开发](../blob/dev/DEVELOP.md)
 5. [加入QQ群讨论(168542318)](https://jq.qq.com/?_wv=1027&k=iF8dguHU)
 

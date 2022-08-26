@@ -97,6 +97,7 @@ PRemoteM 是一款现代的远程会话管理和启动器，它让你能够在�
 2. [帮助翻译](./Help-wanted:-Translation)
 3. [帮买点霸王防脱](#欢迎捐赠)
 4. [参与开发](../blob/dev/DEVELOP.md)
+5. [加入QQ群讨论(168542318)](https://jq.qq.com/?_wv=1027&k=iF8dguHU)
 
 ## 欢迎捐咖啡
 

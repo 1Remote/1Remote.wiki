@@ -47,7 +47,7 @@ If you'd like to help out, please add your name and how we can contact you to th
 - Chinese
 
   - [x] [zh-CN](../tree/dev_net6/Ui/Resources/Languages/zh-cn.xaml) (@[Shawn](https://github.com/VShawn))
-  - [ ] zh-TW
+  - [ ] zh-TW (@[yrctw](https://github.com/yrctw))
   - [ ] zh-HK
 
 - Czech

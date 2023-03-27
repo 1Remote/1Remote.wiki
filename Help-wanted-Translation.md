@@ -1,1 +1,1 @@
-# Move to: https://1remote.github.io/usage/misc/help-translation/#currrent-contributors
+# Move to: https://1remote.github.io/usage/misc/help-translation

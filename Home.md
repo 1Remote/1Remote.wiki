@@ -1,7 +1,3 @@
-# Please check the `Sidebar` for navigation
+Link to document:
 
-:point_right:
-
-:point_right:
-
-:point_right:
+###  http://1remote.org/usage/quick-start/

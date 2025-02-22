@@ -1,3 +1,6 @@
+- [Telemetry statistical data disclosure 2025.02.22](https://github.com/1Remote/1Remote/wiki/Telemetry-statistical-data-disclosure-2025.02.22)
+
+[obsolete]
 - Protocols
   - [RDP in mstsc.exe mode](./%5BProtocol%5D-RDP-in-mstsc.exe-mode)
   - [APP](./%5BProtocol%5D-APP)
